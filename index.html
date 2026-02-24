@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kausar Ahmed Jibon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+}
+
+#particles-js{
+  position:fixed;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 10%;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+}
+
+.logo{
+  font-weight:700;
+  color:#38bdf8;
+  font-size:20px;
+}
+
+nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+.hero{
+  text-align:center;
+  padding:100px 20px;
+}
+
+.hero img{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  border:3px solid #38bdf8;
+  box-shadow:0 0 30px #38bdf8;
+  margin-bottom:20px;
+}
+
+h1{font-size:2.5rem;}
+
+h2{
+  color:#38bdf8;
+  margin:15px 0;
+}
+
+.buttons{
+  margin-top:20px;
+}
+
+.btn,.btn-outline{
+  padding:10px 25px;
+  border-radius:30px;
+  text-decoration:none;
+  margin:10px;
+}
+
+.btn{
+  background:#38bdf8;
+  color:black;
+}
+
+.btn-outline{
+  border:2px solid #38bdf8;
+  color:#38bdf8;
+}
+
+section{
+  padding:80px 10%;
+  text-align:center;
+}
+
+.skill-box{
+  display:inline-block;
+  margin:10px;
+  padding:10px 20px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.05);
+  box-shadow:0 0 15px rgba(56,189,248,0.6);
+}
+
+.project-card{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  margin:20px auto;
+  border-radius:15px;
+  max-width:500px;
+  box-shadow:0 0 20px rgba(56,189,248,0.4);
+}
+
+form{
+  max-width:500px;
+  margin:20px auto;
+  display:flex;
+  flex-direction:column;
+}
+
+input,textarea{
+  margin:10px 0;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:20px;
+  background:#38bdf8;
+  cursor:pointer;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  background:rgba(0,0,0,0.6);
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+  <div class="logo">KAJ</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <img src="profile.jpg" alt="Kausar Ahmed Jibon">
+  <h1>Kausar Ahmed Jibon</h1>
+  <h2><span class="typing"></span></h2>
+  <p>Engineering Aspirant | Science Student | Future Innovator</p>
+
+  <div class="buttons">
+    <a href="cv.pdf" class="btn" download>Download CV</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am Kausar Ahmed Jibon, an HSC Science student currently studying at
+    Rajshahi Collegiate School and College. I completed my SSC from
+    Gobindaganj Govt High School.
+    <br><br>
+    Passionate about programming, website development, and scientific thinking.
+    My ambition is to pursue engineering at a reputable university and
+    contribute meaningfully to the world of technology.
+  </p>
+</section>
+
+<section>
+  <h2>Core Skills</h2>
+  <div class="skill-box">Programming</div>
+  <div class="skill-box">Web Development</div>
+  <div class="skill-box">Problem Solving</div>
+  <div class="skill-box">Scientific Analysis</div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>Personal Portfolio Website</h3>
+    <p>Designed and developed a responsive personal website using modern web technologies.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>Future Engineering Projects</h3>
+    <p>Preparing for advanced programming and engineering-based innovations.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form name="contact" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="contact">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p>Email: <a href="mailto:kausarahmedjibon27@gmail.com">kausarahmedjibon27@gmail.com</a></p>
+  <p>Facebook: <a href="https://www.facebook.com/kausar.ahmed.jibon.404" target="_blank">Visit Profile</a></p>
+</section>
+
+<footer>
+  © 2026 Kausar Ahmed Jibon | Built with Vision 🚀
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<script>
+// Typing Effect
+const text = ["Future Engineer", "Tech Enthusiast", "Problem Solver"];
+let count = 0;
+let index = 0;
+
+(function type(){
+  if(count === text.length) count = 0;
+  let current = text[count];
+  document.querySelector(".typing").textContent =
+    current.slice(0, ++index);
+
+  if(index === current.length){
+    count++;
+    index = 0;
+  }
+  setTimeout(type, 120);
+})();
+
+// Particles
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 80 },
+    size: { value: 3 },
+    move: { speed: 2 },
+    line_linked: { enable: true }
+  }
+});
+</script>
+
+</body>
+</html>
